@@ -26,4 +26,23 @@ Where:
 ## How to run
 
 ```bash
+
 python compound_interest.py
+
+
+Example
+
+
+Enter principal
+1000
+Year amount on deposit
+   1             1050.00
+   2             1102.50
+   3             1157.63
+   4             1215.51
+   5             1276.28
+   6             1340.10
+   7             1477.46
+   8             1551.33
+   9             1628.89
+  10             1628.89
